@@ -1,0 +1,15 @@
+﻿# Node
+node_modules/
+
+# Env
+backend/.env
+frontend/.env
+
+# Logs
+*.log
+
+# Vite build
+frontend/dist/
+
+# Misc
+.DS_Store

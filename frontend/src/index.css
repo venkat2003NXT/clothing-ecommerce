@@ -1,0 +1,14 @@
+body {
+  padding-top: 70px;
+  background: #f8f9fa;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.container-max {
+  max-width: 1200px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.cursor-pointer { cursor: pointer; }
